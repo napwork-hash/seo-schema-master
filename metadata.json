@@ -1,0 +1,5 @@
+{
+  "name": "SEO Schema Master",
+  "description": "An AI-powered tool that converts descriptions, tables, or raw data into valid JSON-LD SEO schemas with interactive visualizations using Gemini 3 Pro.",
+  "requestFramePermissions": []
+}
